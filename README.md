@@ -1,7 +1,7 @@
 # Energy Consumption Predictor 
 
 ## About the Project
-This project is part of my training, where I learned and practiced the basics of Machine Learning using Python.
+This project is part of my internship , where I learned and practiced the basics of Machine Learning using Python.
 
 It uses **Linear Regression** to predict energy consumption based on operating hours.
 
